@@ -1,0 +1,38 @@
+{
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeDevCommand": "",
+    "devPath": "../app",
+    "distDir": "../app"
+  },
+  "package": {
+    "productName": "Tumbledoro",
+    "version": "0.1.0"
+  },
+  "tauri": {
+    "allowlist": {
+      "all": false
+    },
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' https://*.supabase.co https://*.supabase.in https://*.supabase.io https://*.supabase.net; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://cdn.jsdelivr.net"
+    },
+    "windows": [
+      {
+        "title": "Tumbledoro",
+        "width": 380,
+        "height": 520,
+        "resizable": false
+      }
+    ],
+    "bundle": {
+      "active": true,
+      "targets": ["app", "dmg", "msi"],
+      "identifier": "com.tumbledoro.app",
+      "icon": [
+        "icons/icon.icns",
+        "icons/icon.ico",
+        "icons/icon.png"
+      ]
+    }
+  }
+}

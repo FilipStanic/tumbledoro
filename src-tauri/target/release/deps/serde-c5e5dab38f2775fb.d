@@ -1,0 +1,14 @@
+/Users/filipmac/Documents/Projects/Tumbledoro/src-tauri/target/release/deps/serde-c5e5dab38f2775fb.d: /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/filipmac/Documents/Projects/Tumbledoro/src-tauri/target/release/build/serde-0d6b5838e6c11494/out/private.rs
+
+/Users/filipmac/Documents/Projects/Tumbledoro/src-tauri/target/release/deps/libserde-c5e5dab38f2775fb.rlib: /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/filipmac/Documents/Projects/Tumbledoro/src-tauri/target/release/build/serde-0d6b5838e6c11494/out/private.rs
+
+/Users/filipmac/Documents/Projects/Tumbledoro/src-tauri/target/release/deps/libserde-c5e5dab38f2775fb.rmeta: /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/filipmac/Documents/Projects/Tumbledoro/src-tauri/target/release/build/serde-0d6b5838e6c11494/out/private.rs
+
+/Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/filipmac/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/filipmac/Documents/Projects/Tumbledoro/src-tauri/target/release/build/serde-0d6b5838e6c11494/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/filipmac/Documents/Projects/Tumbledoro/src-tauri/target/release/build/serde-0d6b5838e6c11494/out

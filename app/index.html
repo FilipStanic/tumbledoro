@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tumbledoro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <button id="sync-toggle" class="sync-toggle" aria-label="Sync code">
+        <span class="dots">•••</span>
+      </button>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+        <span id="theme-icon" class="theme-icon" aria-hidden="true">☾</span>
+      </button>
+
+      <section id="sync-panel" class="sync-panel" aria-hidden="true">
+        <h2>Sync Code</h2>
+        <p>Enter sync code (A–Z, 6 chars).</p>
+        <div class="sync-input-row">
+          <input
+            id="sync-input"
+            type="text"
+            maxlength="6"
+            placeholder="e.g. TUMBLE"
+            autocomplete="off"
+          />
+          <button id="sync-edit" class="sync-edit" aria-label="Edit sync code">
+            ✎
+          </button>
+        </div>
+        <div class="sync-actions">
+          <button id="sync-save" class="btn primary">Save</button>
+          <button id="sync-clear" class="btn ghost">Clear</button>
+        </div>
+        <div id="sync-status" class="sync-status" aria-live="polite"></div>
+      </section>
+      <header class="app-header">
+        <h1>Tumbledoro</h1>
+        <p class="subtitle">A minimal 25-minute focus timer.</p>
+      </header>
+
+      <section class="timer-card">
+        <div id="timer-display" class="timer-display">25:00</div>
+        <div id="mode-label" class="mode-label">Focus</div>
+        <div class="timer-controls">
+          <button id="start-btn" class="btn primary">Start</button>
+          <button id="reset-btn" class="btn ghost">Reset</button>
+        </div>
+      </section>
+
+      <section class="stats-card">
+        <div class="stat">
+          <span class="label">All-Time Sessions</span>
+          <span id="total-sessions" class="value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">Today</span>
+          <span id="today-sessions" class="value">0</span>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
